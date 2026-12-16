@@ -1,28 +1,28 @@
 class Gentrail < Formula
   desc "Inspect local coding agent sessions and flag failed tool calls and retry loops"
   homepage "https://github.com/aigentrail/gentrail-local"
-  version "0.1.0"
+  version "0.2.0"
   license "Elastic-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/aigentrail/gentrail-local/releases/download/v#{version}/gentrail-darwin-arm64.tar.gz"
-      sha256 "1908ba346d638e2b67e0784b1a759fee85cdc83465ca5f2da27a078fd998ebb4"
+      sha256 "3a714fbbcf35250339b5b1692524e74f97af923eee024592b7ccb1153bac53f9"
     end
     on_intel do
       url "https://github.com/aigentrail/gentrail-local/releases/download/v#{version}/gentrail-darwin-x86_64.tar.gz"
-      sha256 "b44ce902b56bf0e6debdba9ef341f3ba4ac29b0cb6c46838249ff787e047747d"
+      sha256 "2baecf4d05164c8eba5db239862de69243c51df01786a60a43fab4dbc0a826e5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/aigentrail/gentrail-local/releases/download/v#{version}/gentrail-linux-aarch64.tar.gz"
-      sha256 "3f0f50dd73894e3eda6a1a8a0c154c648de37cc0634b53d6c0ee1460db7658a4"
+      sha256 "661e09f648af99809e648dc4aa00cb6db003f8b89fb6565208572601a2629556"
     end
     on_intel do
       url "https://github.com/aigentrail/gentrail-local/releases/download/v#{version}/gentrail-linux-x86_64.tar.gz"
-      sha256 "364d3fcdd6ec96bdfd2ecde458a9b38ee9baa4c3e4ff5d1fb717b38ed002908f"
+      sha256 "820a450d002a530e7f378cf5d98dcd29bf61b655943ee759ccfa474db2259052"
     end
   end
 
